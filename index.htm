@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>My Digital Service Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+    }
+    header {
+      background: linear-gradient(90deg,#0f2027,#203a43,#2c5364);
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #2c5364;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 15px;
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    .btn.pay {
+      background: #0066ff;
+    }
+    form {
+      padding: 20px;
+      background: #fff;
+      margin: 20px;
+      border-radius: 10px;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #203a43;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>My Digital Service Portal</h1>
+  <p>CSC | Online Application | Digital Services</p>
+</header>
+
+<!-- DASHBOARD -->
+<div class="dashboard">
+  <div class="card">
+    <h3>Aadhar Services</h3>
+    <p>Update / Print / Download</p>
+    <a class="btn" href="https://wa.me/917027080269?text=Aadhar%20Service%20Apply">Apply on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <h3>PAN Card</h3>
+    <p>New / Correction</p>
+    <a class="btn" href="https://wa.me/917027080269?text=PAN%20Card%20Apply">Apply on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <h3>Certificates</h3>
+    <p>Income | Caste | Domicile</p>
+    <a class="btn" href="https://wa.me/917027080269?text=Certificate%20Apply">Apply on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <h3>Online Payment</h3>
+    <p>Pay service charges</p>
+    <a class="btn pay" href="#">Pay via UPI / Razorpay</a>
+  </div>
+</div>
+
+<!-- ONLINE APPLICATION FORM -->
+<form>
+  <h2>Online Application Form</h2>
+
+  <label>Full Name</label>
+  <input type="text" placeholder="Enter your name" required>
+
+  <label>Mobile Number</label>
+  <input type="tel" placeholder="Enter mobile number" required>
+
+  <label>Select Service</label>
+  <select>
+    <option>Aadhar Service</option>
+    <option>PAN Card</option>
+    <option>Certificate</option>
+    <option>Other Service</option>
+  </select>
+
+  <label>Message</label>
+  <input type="text" placeholder="Details">
+
+  <a class="btn" href="https://wa.me/917027080269">Submit via WhatsApp</a>
+</form>
+
+<footer>
+  © 2025 My Digital Service Portal | All Rights Reserved
+</footer>
+
+</body>
+</html>
